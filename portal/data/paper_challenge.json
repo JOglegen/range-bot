@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-02T12:04:34.848621",
+  "updated_at": "2026-12-02T15:55:00.345332",
   "mode": "paper_challenge",
   "status": "OPEN",
   "starting_cash": 1000.0,
   "target_equity": 2000.0,
-  "cash": 22.45,
-  "equity": 1198.07,
-  "return_pct": 19.81,
-  "progress_to_double_pct": 19.81,
+  "cash": 34.55,
+  "equity": 1215.5,
+  "return_pct": 21.55,
+  "progress_to_double_pct": 21.55,
   "benchmark": {
     "symbol": "SPY",
     "start_price": 744.39,
-    "last_price": 739.05,
+    "last_price": 737.99,
     "shares": 1.343382,
-    "equity": 992.83,
-    "return_pct": -0.72,
+    "equity": 991.4,
+    "return_pct": -0.86,
     "method": "Buy-and-hold SPY from paper challenge start"
   },
   "vs_benchmark": {
-    "equity_delta": 205.24,
-    "return_delta_pct": 20.53,
+    "equity_delta": 224.1,
+    "return_delta_pct": 22.41,
     "leader": "RangeBot"
   },
   "positions": {
     "PLD": {
       "qty": 2.202153,
       "entry_price": 125.535,
-      "last_price": 128.1,
+      "last_price": 127.73,
       "stop": 120.96,
       "target": 136.31,
       "entry_time": "2026-10-22T18:06:49.733577",
       "ma20_at_entry": 129.0868,
       "source": "20-day range BUY"
     },
-    "EOG": {
-      "qty": 2.022209,
-      "entry_price": 146.915,
-      "last_price": 152.65,
-      "stop": 139.03,
-      "target": 165.93,
-      "entry_time": "2026-11-04T20:37:08.463081",
-      "ma20_at_entry": 156.3486,
-      "source": "20-day range BUY"
-    },
     "CVX": {
       "qty": 1.365124,
       "entry_price": 212.93,
-      "last_price": 213.61,
+      "last_price": 217.405,
       "stop": 204.78,
       "target": 236.48,
       "entry_time": "2026-11-06T00:43:25.151094",
@@ -56,11 +46,21 @@
     "ABT": {
       "qty": 2.796617,
       "entry_price": 105.39,
-      "last_price": 104.85,
+      "last_price": 106.92,
       "stop": 99.51,
       "target": 117.07,
       "entry_time": "2026-11-24T23:11:51.450453",
       "ma20_at_entry": 107.513,
+      "source": "20-day range BUY"
+    },
+    "SYK": {
+      "qty": 0.960399,
+      "entry_price": 316.405,
+      "last_price": 316.405,
+      "stop": 300.28,
+      "target": 349.48,
+      "entry_time": "2026-12-02T15:55:00.345332",
+      "ma20_at_entry": 321.3562,
       "source": "20-day range BUY"
     }
   },
@@ -944,9 +944,29 @@
       "value": 294.74,
       "pnl": 0,
       "reason": "20-day range BUY"
+    },
+    {
+      "time": "2026-12-02T15:55:00.345332",
+      "symbol": "EOG",
+      "side": "SELL",
+      "qty": 2.022209,
+      "price": 156.25,
+      "value": 315.97,
+      "pnl": 18.88,
+      "reason": "EXIT"
+    },
+    {
+      "time": "2026-12-02T15:55:00.345332",
+      "symbol": "SYK",
+      "side": "BUY",
+      "qty": 0.960399,
+      "price": 316.405,
+      "value": 303.88,
+      "pnl": 0,
+      "reason": "20-day range BUY"
     }
   ],
-  "latest_scan_at": "2026-12-02T12:04:22.324065",
+  "latest_scan_at": "2026-12-02T15:54:39.628820",
   "rules": {
     "paper_only": true,
     "max_positions": 4,

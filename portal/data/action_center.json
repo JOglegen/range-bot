@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-02T12:04:34.284571",
-  "range_scanned_at": "2026-12-02T12:04:22.324065",
-  "income_scanned_at": "2026-12-02T12:04:27.463108",
-  "study_scanned_at": "2026-12-02T12:04:34.284571",
+  "built_at": "2026-12-02T15:54:59.524583",
+  "range_scanned_at": "2026-12-02T15:54:39.628820",
+  "income_scanned_at": "2026-12-02T15:54:47.232190",
+  "study_scanned_at": "2026-12-02T15:54:59.524583",
   "summary": {
-    "trade_entries": 5,
+    "trade_entries": 3,
     "range_watches": 0,
     "income_candidates": 10,
     "study_items": 3
@@ -12,52 +12,32 @@
   "actions": [
     {
       "type": "TRADE ENTRY",
-      "symbol": "ABBV",
-      "priority": 90,
+      "symbol": "SYK",
+      "priority": 88,
       "action": "Review buy zone",
       "status": "Paper bot will recheck before any order",
-      "detail": "Entry $279.88-$285.66 | target $302.98 | stop $274.28",
-      "risk": "3.7% to stop",
-      "source": "20-day range"
-    },
-    {
-      "type": "TRADE ENTRY",
-      "symbol": "KO",
-      "priority": 90,
-      "action": "Review buy zone",
-      "status": "Paper bot will recheck before any order",
-      "detail": "Entry $92.49-$94.37 | target $100.00 | stop $90.64",
-      "risk": "3.6% to stop",
+      "detail": "Entry $306.41-$317.18 | target $349.48 | stop $300.28",
+      "risk": "5.1% to stop",
       "source": "20-day range"
     },
     {
       "type": "TRADE ENTRY",
       "symbol": "JNJ",
-      "priority": 88,
+      "priority": 82,
       "action": "Review buy zone",
       "status": "Paper bot will recheck before any order",
       "detail": "Entry $263.37-$269.73 | target $288.81 | stop $258.10",
-      "risk": "2.9% to stop",
+      "risk": "4.3% to stop",
       "source": "20-day range"
     },
     {
       "type": "TRADE ENTRY",
-      "symbol": "PGR",
-      "priority": 87,
+      "symbol": "ZTS",
+      "priority": 76,
       "action": "Review buy zone",
       "status": "Paper bot will recheck before any order",
-      "detail": "Entry $224.17-$228.38 | target $241.02 | stop $219.69",
-      "risk": "3.0% to stop",
-      "source": "20-day range"
-    },
-    {
-      "type": "TRADE ENTRY",
-      "symbol": "TMO",
-      "priority": 81,
-      "action": "Review buy zone",
-      "status": "Paper bot will recheck before any order",
-      "detail": "Entry $661.60-$678.09 | target $727.56 | stop $648.37",
-      "risk": "4.2% to stop",
+      "detail": "Entry $78.35-$81.08 | target $89.29 | stop $76.78",
+      "risk": "2.1% to stop",
       "source": "20-day range"
     },
     {
@@ -66,8 +46,8 @@
       "priority": 100,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 7.24% | avg/mo $0.074 | paid 13/12 months",
-      "risk": "6.3% 52w drawdown",
+      "detail": "Yield 7.15% | avg/mo $0.074 | paid 13/12 months",
+      "risk": "5.1% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -76,8 +56,8 @@
       "priority": 100,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 4.42% | avg/mo $0.089 | paid 12/12 months",
-      "risk": "5.0% 52w drawdown",
+      "detail": "Yield 4.39% | avg/mo $0.089 | paid 12/12 months",
+      "risk": "4.4% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -86,8 +66,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 7.58% | avg/mo $0.362 | paid 12/12 months",
-      "risk": "11.3% 52w drawdown",
+      "detail": "Yield 7.54% | avg/mo $0.362 | paid 12/12 months",
+      "risk": "10.9% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -97,7 +77,7 @@
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
       "detail": "Yield 6.70% | avg/mo $0.305 | paid 13/12 months",
-      "risk": "7.9% 52w drawdown",
+      "risk": "7.8% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -106,8 +86,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 5.51% | avg/mo $0.190 | paid 12/12 months",
-      "risk": "10.7% 52w drawdown",
+      "detail": "Yield 5.45% | avg/mo $0.190 | paid 12/12 months",
+      "risk": "9.7% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -116,8 +96,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 5.22% | avg/mo $0.080 | paid 13/12 months",
-      "risk": "1.2% 52w drawdown",
+      "detail": "Yield 5.28% | avg/mo $0.080 | paid 13/12 months",
+      "risk": "2.3% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -127,17 +107,17 @@
       "action": "EXIT",
       "status": "Study list alert, manual review",
       "detail": "at/above the ceiling \u2014 take profits, no new longs",
-      "risk": "pos 76.8%",
+      "risk": "pos 90.7%",
       "source": "GitHub issue #5 study list"
     },
     {
       "type": "STUDY WATCH",
       "symbol": "ERX",
-      "priority": 20,
+      "priority": 45,
       "action": "WAIT",
       "status": "Study list alert, manual review",
       "detail": "mid-range, no edge yet",
-      "risk": "pos 32.6%",
+      "risk": "pos 52.2%",
       "source": "GitHub issue #5 study list"
     },
     {
@@ -147,7 +127,7 @@
       "action": "WAIT",
       "status": "Study list alert, manual review",
       "detail": "mid-range, no edge yet",
-      "risk": "pos 38.9%",
+      "risk": "pos 34.6%",
       "source": "GitHub issue #5 study list"
     }
   ]
