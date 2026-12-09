@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-08T06:38:16.240008",
-  "range_scanned_at": "2026-12-08T06:38:02.644451",
-  "income_scanned_at": "2026-12-08T06:38:07.956384",
-  "study_scanned_at": "2026-12-08T06:38:16.240008",
+  "built_at": "2026-12-09T00:14:25.458054",
+  "range_scanned_at": "2026-12-09T00:14:09.771427",
+  "income_scanned_at": "2026-12-09T00:14:15.485389",
+  "study_scanned_at": "2026-12-09T00:14:25.458054",
   "summary": {
-    "trade_entries": 2,
+    "trade_entries": 3,
     "range_watches": 0,
     "income_candidates": 10,
     "study_items": 3
@@ -12,18 +12,28 @@
   "actions": [
     {
       "type": "TRADE ENTRY",
+      "symbol": "SYK",
+      "priority": 95,
+      "action": "Review buy zone",
+      "status": "Paper bot will recheck before any order",
+      "detail": "Entry $305.08-$312.53 | target $334.89 | stop $298.98",
+      "risk": "2.2% to stop",
+      "source": "20-day range"
+    },
+    {
+      "type": "TRADE ENTRY",
       "symbol": "PEP",
-      "priority": 82,
+      "priority": 79,
       "action": "Review buy zone",
       "status": "Paper bot will recheck before any order",
       "detail": "Entry $135.87-$138.57 | target $146.68 | stop $133.16",
-      "risk": "3.3% to stop",
+      "risk": "2.9% to stop",
       "source": "20-day range"
     },
     {
       "type": "TRADE ENTRY",
       "symbol": "JNJ",
-      "priority": 72,
+      "priority": 73,
       "action": "Review buy zone",
       "status": "Paper bot will recheck before any order",
       "detail": "Entry $262.61-$269.16 | target $288.81 | stop $257.36",
@@ -36,8 +46,8 @@
       "priority": 100,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 6.97% | avg/mo $0.078 | paid 12/12 months",
-      "risk": "6.4% 52w drawdown",
+      "detail": "Yield 7.01% | avg/mo $0.078 | paid 12/12 months",
+      "risk": "6.9% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -46,8 +56,8 @@
       "priority": 100,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 4.41% | avg/mo $0.089 | paid 12/12 months",
-      "risk": "4.8% 52w drawdown",
+      "detail": "Yield 4.43% | avg/mo $0.089 | paid 12/12 months",
+      "risk": "5.2% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -56,8 +66,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 7.54% | avg/mo $0.362 | paid 12/12 months",
-      "risk": "10.9% 52w drawdown",
+      "detail": "Yield 7.66% | avg/mo $0.362 | paid 12/12 months",
+      "risk": "12.3% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -66,8 +76,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 6.07% | avg/mo $0.306 | paid 12/12 months",
-      "risk": "5.8% 52w drawdown",
+      "detail": "Yield 6.10% | avg/mo $0.306 | paid 12/12 months",
+      "risk": "6.4% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -76,18 +86,18 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 5.23% | avg/mo $0.190 | paid 12/12 months",
-      "risk": "6.0% 52w drawdown",
+      "detail": "Yield 5.31% | avg/mo $0.190 | paid 12/12 months",
+      "risk": "7.4% 52w drawdown",
       "source": "monthly dividend"
     },
     {
       "type": "INCOME WATCH",
-      "symbol": "APLE",
+      "symbol": "SPHD",
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 4.76% | avg/mo $0.080 | paid 12/12 months",
-      "risk": "0.0% 52w drawdown",
+      "detail": "Yield 4.75% | avg/mo $0.207 | paid 12/12 months",
+      "risk": "2.4% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -97,17 +107,17 @@
       "action": "WAIT",
       "status": "Study list alert, manual review",
       "detail": "mid-range, no edge yet",
-      "risk": "pos 49.3%",
+      "risk": "pos 51.4%",
       "source": "GitHub issue #5 study list"
     },
     {
       "type": "STUDY WATCH",
       "symbol": "EIX",
-      "priority": 68,
-      "action": "EXIT",
+      "priority": 70,
+      "action": "WAIT",
       "status": "Study list alert, manual review",
-      "detail": "at/above the ceiling \u2014 take profits, no new longs",
-      "risk": "pos 76.7%",
+      "detail": "mid-range, no edge yet",
+      "risk": "pos 68.9%",
       "source": "GitHub issue #5 study list"
     },
     {
@@ -117,7 +127,7 @@
       "action": "WAIT",
       "status": "Study list alert, manual review",
       "detail": "mid-range, no edge yet",
-      "risk": "pos 23.1%",
+      "risk": "pos 29.8%",
       "source": "GitHub issue #5 study list"
     }
   ]
