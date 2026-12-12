@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-11T09:58:03.590366",
+  "updated_at": "2026-12-12T06:41:17.783764",
   "mode": "paper_challenge",
   "status": "OPEN",
   "starting_cash": 1000.0,
   "target_equity": 2000.0,
-  "cash": 25.98,
-  "equity": 1167.44,
-  "return_pct": 16.74,
-  "progress_to_double_pct": 16.74,
+  "cash": 9.4,
+  "equity": 1150.08,
+  "return_pct": 15.01,
+  "progress_to_double_pct": 15.01,
   "benchmark": {
     "symbol": "SPY",
     "start_price": 744.39,
-    "last_price": 703.5,
+    "last_price": 705.29,
     "shares": 1.343382,
-    "equity": 945.07,
-    "return_pct": -5.49,
+    "equity": 947.47,
+    "return_pct": -5.25,
     "method": "Buy-and-hold SPY from paper challenge start"
   },
   "vs_benchmark": {
-    "equity_delta": 222.37,
-    "return_delta_pct": 22.23,
+    "equity_delta": 202.61,
+    "return_delta_pct": 20.26,
     "leader": "RangeBot"
   },
   "positions": {
     "PLD": {
       "qty": 2.202153,
       "entry_price": 125.535,
-      "last_price": 124.54,
+      "last_price": 125.28,
       "stop": 120.96,
       "target": 136.31,
       "entry_time": "2026-10-22T18:06:49.733577",
       "ma20_at_entry": 129.0868,
       "source": "20-day range BUY"
     },
-    "CVX": {
-      "qty": 1.365124,
-      "entry_price": 212.93,
-      "last_price": 210.08,
-      "stop": 204.78,
-      "target": 236.48,
-      "entry_time": "2026-11-06T00:43:25.151094",
-      "ma20_at_entry": 224.358,
-      "source": "20-day range BUY"
-    },
     "ABT": {
       "qty": 2.796617,
       "entry_price": 105.39,
-      "last_price": 103.18,
+      "last_price": 104.1,
       "stop": 99.51,
       "target": 117.07,
       "entry_time": "2026-11-24T23:11:51.450453",
@@ -56,11 +46,21 @@
     "TMUS": {
       "qty": 1.807959,
       "entry_price": 161.43,
-      "last_price": 161.43,
+      "last_price": 158.27,
       "stop": 155.72,
       "target": 174.36,
       "entry_time": "2026-12-11T06:44:05.528400",
       "ma20_at_entry": 166.9663,
+      "source": "20-day range BUY"
+    },
+    "SBUX": {
+      "qty": 2.797965,
+      "entry_price": 102.76,
+      "last_price": 102.76,
+      "stop": 100.63,
+      "target": 112.12,
+      "entry_time": "2026-12-12T06:41:17.783764",
+      "ma20_at_entry": 107.4485,
       "source": "20-day range BUY"
     }
   },
@@ -984,9 +984,29 @@
       "value": 291.86,
       "pnl": 0,
       "reason": "20-day range BUY"
+    },
+    {
+      "time": "2026-12-12T06:41:17.783764",
+      "symbol": "CVX",
+      "side": "SELL",
+      "qty": 1.365124,
+      "price": 198.47,
+      "value": 270.94,
+      "pnl": -19.74,
+      "reason": "WAIT"
+    },
+    {
+      "time": "2026-12-12T06:41:17.783764",
+      "symbol": "SBUX",
+      "side": "BUY",
+      "qty": 2.797965,
+      "price": 102.76,
+      "value": 287.52,
+      "pnl": 0,
+      "reason": "20-day range BUY"
     }
   ],
-  "latest_scan_at": "2026-12-11T09:57:41.619786",
+  "latest_scan_at": "2026-12-12T06:41:02.347256",
   "rules": {
     "paper_only": true,
     "max_positions": 4,
