@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-16T09:05:32.412863",
+  "updated_at": "2026-12-16T21:52:52.535461",
   "mode": "paper_challenge",
   "status": "OPEN",
   "starting_cash": 1000.0,
   "target_equity": 2000.0,
-  "cash": 9.4,
-  "equity": 1156.57,
-  "return_pct": 15.66,
-  "progress_to_double_pct": 15.66,
+  "cash": 0.0,
+  "equity": 1139.24,
+  "return_pct": 13.92,
+  "progress_to_double_pct": 13.92,
   "benchmark": {
     "symbol": "SPY",
     "start_price": 744.39,
-    "last_price": 697.43,
+    "last_price": 696.15,
     "shares": 1.343382,
-    "equity": 936.91,
-    "return_pct": -6.31,
+    "equity": 935.2,
+    "return_pct": -6.48,
     "method": "Buy-and-hold SPY from paper challenge start"
   },
   "vs_benchmark": {
-    "equity_delta": 219.66,
-    "return_delta_pct": 21.97,
+    "equity_delta": 204.04,
+    "return_delta_pct": 20.4,
     "leader": "RangeBot"
   },
   "positions": {
     "PLD": {
       "qty": 2.202153,
       "entry_price": 125.535,
-      "last_price": 127.13,
+      "last_price": 125.66,
       "stop": 120.96,
       "target": 136.31,
       "entry_time": "2026-10-22T18:06:49.733577",
@@ -36,31 +36,31 @@
     "ABT": {
       "qty": 2.796617,
       "entry_price": 105.39,
-      "last_price": 103.67,
+      "last_price": 104.79,
       "stop": 99.51,
       "target": 117.07,
       "entry_time": "2026-11-24T23:11:51.450453",
       "ma20_at_entry": 107.513,
       "source": "20-day range BUY"
     },
-    "TMUS": {
-      "qty": 1.807959,
-      "entry_price": 161.43,
-      "last_price": 157.69,
-      "stop": 155.72,
-      "target": 174.36,
-      "entry_time": "2026-12-11T06:44:05.528400",
-      "ma20_at_entry": 166.9663,
+    "HON": {
+      "qty": 1.318926,
+      "entry_price": 215.94,
+      "last_price": 215.94,
+      "stop": 207.35,
+      "target": 238.45,
+      "entry_time": "2026-12-16T21:52:52.535461",
+      "ma20_at_entry": 226.601,
       "source": "20-day range BUY"
     },
-    "SBUX": {
-      "qty": 2.797965,
-      "entry_price": 102.76,
-      "last_price": 104.43,
-      "stop": 100.63,
-      "target": 112.12,
-      "entry_time": "2026-12-12T06:41:17.783764",
-      "ma20_at_entry": 107.4485,
+    "HD": {
+      "qty": 0.866399,
+      "entry_price": 328.54,
+      "last_price": 328.54,
+      "stop": 321.59,
+      "target": 363.36,
+      "entry_time": "2026-12-16T21:52:52.535461",
+      "ma20_at_entry": 346.6551,
       "source": "20-day range BUY"
     }
   },
@@ -1004,9 +1004,49 @@
       "value": 287.52,
       "pnl": 0,
       "reason": "20-day range BUY"
+    },
+    {
+      "time": "2026-12-16T21:52:52.535461",
+      "symbol": "TMUS",
+      "side": "SELL",
+      "qty": 1.807959,
+      "price": 154.07,
+      "value": 278.55,
+      "pnl": -13.31,
+      "reason": "WAIT"
+    },
+    {
+      "time": "2026-12-16T21:52:52.535461",
+      "symbol": "SBUX",
+      "side": "SELL",
+      "qty": 2.797965,
+      "price": 100.61,
+      "value": 281.5,
+      "pnl": -6.02,
+      "reason": "WAIT"
+    },
+    {
+      "time": "2026-12-16T21:52:52.535461",
+      "symbol": "HON",
+      "side": "BUY",
+      "qty": 1.318926,
+      "price": 215.94,
+      "value": 284.81,
+      "pnl": 0,
+      "reason": "20-day range BUY"
+    },
+    {
+      "time": "2026-12-16T21:52:52.535461",
+      "symbol": "HD",
+      "side": "BUY",
+      "qty": 0.866399,
+      "price": 328.54,
+      "value": 284.65,
+      "pnl": 0,
+      "reason": "20-day range BUY"
     }
   ],
-  "latest_scan_at": "2026-12-16T09:05:20.321019",
+  "latest_scan_at": "2026-12-16T21:52:36.782523",
   "rules": {
     "paper_only": true,
     "max_positions": 4,
