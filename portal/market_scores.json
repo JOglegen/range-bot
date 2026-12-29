@@ -1,483 +1,99 @@
 {
-  "generated_at": "2026-12-26T01:06:09.254730Z",
+  "generated_at": "2026-12-29T03:40:06.092130Z",
   "model_count": "13 technical + 2 CoT (ag only)",
   "asset_count": 17,
-  "best_opportunity": "S&P 500",
+  "best_opportunity": "Live Cattle",
   "assets": [
     {
-      "name": "S&P 500",
-      "ticker": "SPY",
-      "category": "etf",
-      "score": 50,
+      "name": "AMD",
+      "ticker": "AMD",
+      "category": "stock",
+      "score": 58,
       "direction": "HOLD",
       "buy_votes": 4,
-      "sell_votes": 4,
-      "hold_votes": 5,
-      "confidence": 0.0,
-      "kelly_size": 0.0,
-      "price": 740.23,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": 0,
-          "value": 0.51,
-          "note": "price +0.5% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 1,
-          "value": 1.4,
-          "note": "MACD +1.4 hist +2.1"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 56.6,
-          "note": "RSI 56.6"
-        },
-        {
-          "model": "bollinger",
-          "vote": -1,
-          "value": 0.81,
-          "note": "%B 0.81 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": -1,
-          "value": 99.6,
-          "note": "Stoch %K 99.6"
-        },
-        {
-          "model": "roc10",
-          "vote": 1,
-          "value": 5.56,
-          "note": "10-day ROC +5.6%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": 0,
-          "value": -0.048,
-          "note": "slope -0.048%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.51,
-          "note": "vol ratio 0.51x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -6.275,
-          "note": "vol slope -6.27%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 1,
-          "value": 1.57,
-          "note": "ATR 1.57% (calm)"
-        },
-        {
-          "model": "range_pos",
-          "vote": -1,
-          "value": 1.025,
-          "note": "range position 102%"
-        },
-        {
-          "model": "candle",
-          "vote": 1,
-          "value": 0.86,
-          "note": "bullish body 86%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 1.24,
-          "note": "z-score +1.24"
-        }
-      ]
-    },
-    {
-      "name": "Apple",
-      "ticker": "AAPL",
-      "category": "stock",
-      "score": 50,
-      "direction": "HOLD",
-      "buy_votes": 2,
       "sell_votes": 2,
-      "hold_votes": 9,
-      "confidence": 0.0,
+      "hold_votes": 7,
+      "confidence": 0.154,
       "kelly_size": 0.0,
-      "price": 345.67,
+      "price": 484.13,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": 0,
-          "value": 0.02,
-          "note": "price +0.0% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -2.68,
-          "note": "MACD -2.7 hist +0.3"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 49.8,
-          "note": "RSI 49.8"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.562,
-          "note": "%B 0.56 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": 0,
-          "value": 71.3,
-          "note": "Stoch %K 71.3"
-        },
-        {
-          "model": "roc10",
-          "vote": 0,
-          "value": 1.24,
-          "note": "10-day ROC +1.2%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": -1,
-          "value": -0.287,
-          "note": "slope -0.287%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.29,
-          "note": "vol ratio 0.29x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -5.008,
-          "note": "vol slope -5.01%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 1,
-          "value": 1.86,
-          "note": "ATR 1.86% (calm)"
-        },
-        {
-          "model": "range_pos",
-          "vote": 0,
-          "value": 0.619,
-          "note": "range position 62%"
-        },
-        {
-          "model": "candle",
-          "vote": 1,
-          "value": 0.65,
-          "note": "bullish body 65%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 0.25,
-          "note": "z-score +0.25"
-        }
-      ]
-    },
-    {
-      "name": "Coca-Cola",
-      "ticker": "KO",
-      "category": "stock",
-      "score": 50,
-      "direction": "HOLD",
-      "buy_votes": 2,
-      "sell_votes": 2,
-      "hold_votes": 9,
-      "confidence": 0.0,
-      "kelly_size": 0.0,
-      "price": 94.07,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": 0,
-          "value": -0.68,
-          "note": "price -0.7% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -0.87,
-          "note": "MACD -0.9 hist +0.0"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 39.8,
-          "note": "RSI 39.8"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.419,
-          "note": "%B 0.42 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": 0,
-          "value": 43.3,
-          "note": "Stoch %K 43.3"
-        },
-        {
-          "model": "roc10",
-          "vote": 0,
-          "value": -1.17,
-          "note": "10-day ROC -1.2%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": -1,
-          "value": -0.167,
-          "note": "slope -0.167%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.36,
-          "note": "vol ratio 0.36x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -4.458,
-          "note": "vol slope -4.46%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 1,
-          "value": 1.46,
-          "note": "ATR 1.46% (calm)"
-        },
-        {
-          "model": "range_pos",
-          "vote": 0,
-          "value": 0.364,
-          "note": "range position 36%"
-        },
-        {
-          "model": "candle",
-          "vote": 1,
-          "value": 0.78,
-          "note": "bullish body 78%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": -0.32,
-          "note": "z-score -0.32"
-        }
-      ]
-    },
-    {
-      "name": "Walmart",
-      "ticker": "WMT",
-      "category": "stock",
-      "score": 50,
-      "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 1,
-      "hold_votes": 11,
-      "confidence": 0.0,
-      "kelly_size": 0.0,
-      "price": 124.71,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": 0,
-          "value": 0.31,
-          "note": "price +0.3% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -1.46,
-          "note": "MACD -1.5 hist +0.3"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 43.5,
-          "note": "RSI 43.5"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.511,
-          "note": "%B 0.51 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": 0,
-          "value": 64.9,
-          "note": "Stoch %K 64.9"
-        },
-        {
-          "model": "roc10",
-          "vote": 0,
-          "value": 0.27,
-          "note": "10-day ROC +0.3%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": -1,
-          "value": -0.344,
-          "note": "slope -0.344%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.6,
-          "note": "vol ratio 0.60x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": 0,
-          "value": 0.263,
-          "note": "vol slope +0.26%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 1,
-          "value": 1.79,
-          "note": "ATR 1.79% (calm)"
-        },
-        {
-          "model": "range_pos",
-          "vote": 0,
-          "value": 0.439,
-          "note": "range position 44%"
-        },
-        {
-          "model": "candle",
-          "vote": 0,
-          "value": 0.47,
-          "note": "indecisive candle 47%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 0.04,
-          "note": "z-score +0.04"
-        }
-      ]
-    },
-    {
-      "name": "Corn",
-      "ticker": "ZC=F",
-      "category": "ag",
-      "score": 50,
-      "direction": "HOLD",
-      "buy_votes": 5,
-      "sell_votes": 5,
-      "hold_votes": 5,
-      "confidence": 0.0,
-      "kelly_size": 0.0,
-      "price": 445.75,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": 0,
-          "value": -0.05,
-          "note": "price -0.0% vs 50-MA"
+          "value": 0.05,
+          "note": "price +0.1% vs 50-MA"
         },
         {
           "model": "macd",
           "vote": 1,
-          "value": 1.47,
-          "note": "MACD +1.5 hist +2.3"
+          "value": 1.96,
+          "note": "MACD +2.0 hist +2.7"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 50.9,
-          "note": "RSI 50.9"
+          "value": 61.2,
+          "note": "RSI 61.2"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.66,
-          "note": "%B 0.66 (0=lower, 1=upper)"
+          "value": 0.701,
+          "note": "%B 0.70 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
-          "vote": -1,
-          "value": 84.8,
-          "note": "Stoch %K 84.8"
+          "vote": 0,
+          "value": 72.1,
+          "note": "Stoch %K 72.1"
         },
         {
           "model": "roc10",
           "vote": 1,
-          "value": 3.24,
-          "note": "10-day ROC +3.2%"
+          "value": 15.19,
+          "note": "10-day ROC +15.2%"
         },
         {
           "model": "trend_slope",
-          "vote": 0,
-          "value": -0.023,
-          "note": "slope -0.023%/day"
+          "vote": 1,
+          "value": 0.607,
+          "note": "slope +0.607%/day"
         },
         {
           "model": "volume_surge",
-          "vote": -1,
-          "value": 1.63,
-          "note": "vol ratio 1.63x price \u2193"
+          "vote": 0,
+          "value": 0.59,
+          "note": "vol ratio 0.59x price \u2191"
         },
         {
           "model": "volume_trend",
-          "vote": 1,
-          "value": 4.534,
-          "note": "vol slope +4.53%/day"
+          "vote": -1,
+          "value": -7.48,
+          "note": "vol slope -7.48%/day"
         },
         {
           "model": "atr_regime",
-          "vote": 1,
-          "value": 1.83,
-          "note": "ATR 1.83% (calm)"
+          "vote": -1,
+          "value": 5.93,
+          "note": "ATR 5.93% (volatile)"
         },
         {
           "model": "range_pos",
-          "vote": -1,
-          "value": 0.791,
-          "note": "range position 79%"
+          "vote": 0,
+          "value": 0.731,
+          "note": "range position 73%"
         },
         {
           "model": "candle",
-          "vote": -1,
-          "value": 0.69,
-          "note": "bearish body 69%"
+          "vote": 1,
+          "value": 0.58,
+          "note": "bullish body 58%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": 0.64,
-          "note": "z-score +0.64"
-        },
-        {
-          "model": "cot_extreme",
-          "vote": 1,
-          "value": 0.0,
-          "note": "funds near max-short (0% of 1y range) \u2014 squeeze fuel"
-        },
-        {
-          "model": "cot_momentum",
-          "vote": -1,
-          "value": -6.3,
-          "note": "funds cut -6.3pp of OI in 4wk \u2014 liquidating"
+          "value": 0.8,
+          "note": "z-score +0.80"
         }
       ]
     },
@@ -485,92 +101,92 @@
       "name": "Soybeans",
       "ticker": "ZS=F",
       "category": "ag",
-      "score": 50,
+      "score": 57,
       "direction": "HOLD",
       "buy_votes": 3,
-      "sell_votes": 3,
-      "hold_votes": 9,
-      "confidence": 0.0,
+      "sell_votes": 1,
+      "hold_votes": 11,
+      "confidence": 0.133,
       "kelly_size": 0.0,
-      "price": 1279.0,
+      "price": 1257.5,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": 1,
-          "value": 2.96,
-          "note": "price +3.0% vs 50-MA"
+          "value": 1.24,
+          "note": "price +1.2% vs 50-MA"
         },
         {
           "model": "macd",
-          "vote": 1,
-          "value": 13.6,
-          "note": "MACD +13.6 hist +1.8"
+          "vote": 0,
+          "value": 13.11,
+          "note": "MACD +13.1 hist -0.5"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 56.7,
-          "note": "RSI 56.7"
+          "value": 50.8,
+          "note": "RSI 50.8"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.768,
-          "note": "%B 0.77 (0=lower, 1=upper)"
+          "value": 0.351,
+          "note": "%B 0.35 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
           "vote": 0,
-          "value": 70.5,
-          "note": "Stoch %K 70.5"
+          "value": 36.6,
+          "note": "Stoch %K 36.6"
         },
         {
           "model": "roc10",
           "vote": 0,
-          "value": 0.55,
-          "note": "10-day ROC +0.6%"
+          "value": -0.53,
+          "note": "10-day ROC -0.5%"
         },
         {
           "model": "trend_slope",
           "vote": 0,
-          "value": 0.043,
-          "note": "slope +0.043%/day"
+          "value": 0.035,
+          "note": "slope +0.035%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.63,
-          "note": "vol ratio 0.63x price \u2193"
+          "value": 0.07,
+          "note": "vol ratio 0.07x price \u2193"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -5.735,
-          "note": "vol slope -5.73%/day"
+          "value": -13.064,
+          "note": "vol slope -13.06%/day"
         },
         {
           "model": "atr_regime",
           "vote": 1,
-          "value": 1.45,
-          "note": "ATR 1.45% (calm)"
+          "value": 1.55,
+          "note": "ATR 1.55% (calm)"
         },
         {
           "model": "range_pos",
-          "vote": -1,
-          "value": 0.757,
-          "note": "range position 76%"
+          "vote": 0,
+          "value": 0.366,
+          "note": "range position 37%"
         },
         {
           "model": "candle",
-          "vote": -1,
-          "value": 0.83,
-          "note": "bearish body 83%"
+          "vote": 1,
+          "value": 0.6,
+          "note": "bullish body 60%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": 1.07,
-          "note": "z-score +1.07"
+          "value": -0.6,
+          "note": "z-score -0.60"
         },
         {
           "model": "cot_extreme",
@@ -587,95 +203,188 @@
       ]
     },
     {
-      "name": "Live Cattle",
-      "ticker": "LE=F",
-      "category": "ag",
-      "score": 50,
+      "name": "Coca-Cola",
+      "ticker": "KO",
+      "category": "stock",
+      "score": 54,
       "direction": "HOLD",
-      "buy_votes": 3,
-      "sell_votes": 3,
-      "hold_votes": 9,
-      "confidence": 0.0,
+      "buy_votes": 2,
+      "sell_votes": 1,
+      "hold_votes": 10,
+      "confidence": 0.077,
       "kelly_size": 0.0,
-      "price": 222.57,
+      "price": 94.86,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": 0,
-          "value": 0.42,
-          "note": "price +0.4% vs 50-MA"
+          "value": 0.08,
+          "note": "price +0.1% vs 50-MA"
         },
         {
           "model": "macd",
           "vote": 0,
-          "value": -0.66,
-          "note": "MACD -0.7 hist +0.3"
+          "value": -0.58,
+          "note": "MACD -0.6 hist +0.3"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 61.4,
-          "note": "RSI 61.4"
+          "value": 41.0,
+          "note": "RSI 41.0"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.799,
-          "note": "%B 0.80 (0=lower, 1=upper)"
+          "value": 0.594,
+          "note": "%B 0.59 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
-          "vote": -1,
-          "value": 90.8,
-          "note": "Stoch %K 90.8"
+          "vote": 0,
+          "value": 57.6,
+          "note": "Stoch %K 57.6"
         },
         {
           "model": "roc10",
           "vote": 0,
-          "value": 2.1,
-          "note": "10-day ROC +2.1%"
+          "value": 0.72,
+          "note": "10-day ROC +0.7%"
         },
         {
           "model": "trend_slope",
           "vote": 0,
-          "value": -0.084,
-          "note": "slope -0.084%/day"
+          "value": -0.123,
+          "note": "slope -0.123%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.44,
-          "note": "vol ratio 0.44x price \u2191"
+          "value": 0.5,
+          "note": "vol ratio 0.50x price \u2191"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -6.041,
-          "note": "vol slope -6.04%/day"
+          "value": -8.347,
+          "note": "vol slope -8.35%/day"
         },
         {
           "model": "atr_regime",
           "vote": 1,
-          "value": 1.29,
-          "note": "ATR 1.29% (calm)"
+          "value": 1.46,
+          "note": "ATR 1.46% (calm)"
         },
         {
           "model": "range_pos",
           "vote": 0,
-          "value": 0.708,
-          "note": "range position 71%"
+          "value": 0.568,
+          "note": "range position 57%"
         },
         {
           "model": "candle",
           "vote": 1,
-          "value": 0.75,
-          "note": "bullish body 75%"
+          "value": 0.57,
+          "note": "bullish body 57%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": 1.19,
-          "note": "z-score +1.19"
+          "value": 0.38,
+          "note": "z-score +0.38"
+        }
+      ]
+    },
+    {
+      "name": "Live Cattle",
+      "ticker": "LE=F",
+      "category": "ag",
+      "score": 53,
+      "direction": "BUY",
+      "buy_votes": 7,
+      "sell_votes": 6,
+      "hold_votes": 2,
+      "confidence": 0.067,
+      "kelly_size": 0.0192,
+      "price": 226.32,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": 1,
+          "value": 2.11,
+          "note": "price +2.1% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -0.31,
+          "note": "MACD -0.3 hist +0.3"
+        },
+        {
+          "model": "rsi14",
+          "vote": -1,
+          "value": 67.2,
+          "note": "RSI 67.2"
+        },
+        {
+          "model": "bollinger",
+          "vote": -1,
+          "value": 1.087,
+          "note": "%B 1.09 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": -1,
+          "value": 128.8,
+          "note": "Stoch %K 128.8"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 4.65,
+          "note": "10-day ROC +4.6%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": 0,
+          "value": -0.002,
+          "note": "slope -0.002%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 1,
+          "value": 3.96,
+          "note": "vol ratio 3.96x price \u2191"
+        },
+        {
+          "model": "volume_trend",
+          "vote": 1,
+          "value": 24.27,
+          "note": "vol slope +24.27%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.27,
+          "note": "ATR 1.27% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": -1,
+          "value": 1.086,
+          "note": "range position 109%"
+        },
+        {
+          "model": "candle",
+          "vote": 1,
+          "value": 1.72,
+          "note": "bullish body 172%"
+        },
+        {
+          "model": "zscore",
+          "vote": -1,
+          "value": 2.35,
+          "note": "z-score +2.35"
         },
         {
           "model": "cot_extreme",
@@ -692,107 +401,95 @@
       ]
     },
     {
-      "name": "Feeder Cattle",
-      "ticker": "GF=F",
-      "category": "ag",
-      "score": 47,
+      "name": "S&P 500",
+      "ticker": "SPY",
+      "category": "etf",
+      "score": 50,
       "direction": "HOLD",
       "buy_votes": 3,
-      "sell_votes": 4,
-      "hold_votes": 8,
-      "confidence": -0.067,
+      "sell_votes": 3,
+      "hold_votes": 7,
+      "confidence": 0.0,
       "kelly_size": 0.0,
-      "price": 329.33,
+      "price": 738.58,
       "votes": [
         {
           "model": "ma50_cross",
-          "vote": -1,
-          "value": -1.08,
-          "note": "price -1.1% vs 50-MA"
+          "vote": 0,
+          "value": 0.37,
+          "note": "price +0.4% vs 50-MA"
         },
         {
           "model": "macd",
-          "vote": 0,
-          "value": -3.13,
-          "note": "MACD -3.1 hist +0.4"
+          "vote": 1,
+          "value": 1.65,
+          "note": "MACD +1.7 hist +0.3"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 58.0,
-          "note": "RSI 58.0"
+          "value": 59.5,
+          "note": "RSI 59.5"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.779,
-          "note": "%B 0.78 (0=lower, 1=upper)"
+          "value": 0.766,
+          "note": "%B 0.77 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
           "vote": -1,
-          "value": 93.7,
-          "note": "Stoch %K 93.7"
+          "value": 96.6,
+          "note": "Stoch %K 96.6"
         },
         {
           "model": "roc10",
-          "vote": 0,
-          "value": 1.23,
-          "note": "10-day ROC +1.2%"
+          "vote": 1,
+          "value": 5.06,
+          "note": "10-day ROC +5.1%"
         },
         {
           "model": "trend_slope",
           "vote": 0,
-          "value": -0.12,
-          "note": "slope -0.120%/day"
+          "value": -0.001,
+          "note": "slope -0.001%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.36,
-          "note": "vol ratio 0.36x price \u2191"
+          "value": 0.73,
+          "note": "vol ratio 0.73x price \u2193"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -11.664,
-          "note": "vol slope -11.66%/day"
+          "value": -8.216,
+          "note": "vol slope -8.22%/day"
         },
         {
           "model": "atr_regime",
           "vote": 1,
-          "value": 1.65,
-          "note": "ATR 1.65% (calm)"
+          "value": 1.54,
+          "note": "ATR 1.54% (calm)"
         },
         {
           "model": "range_pos",
-          "vote": 0,
-          "value": 0.739,
-          "note": "range position 74%"
+          "vote": -1,
+          "value": 0.966,
+          "note": "range position 97%"
         },
         {
           "model": "candle",
-          "vote": 1,
-          "value": 0.74,
-          "note": "bullish body 74%"
+          "vote": 0,
+          "value": 0.47,
+          "note": "indecisive candle 47%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": 1.12,
-          "note": "z-score +1.12"
-        },
-        {
-          "model": "cot_extreme",
-          "vote": 1,
-          "value": 0.09,
-          "note": "funds near max-short (9% of 1y range) \u2014 squeeze fuel"
-        },
-        {
-          "model": "cot_momentum",
-          "vote": -1,
-          "value": -3.8,
-          "note": "funds cut -3.8pp of OI in 4wk \u2014 liquidating"
+          "value": 1.06,
+          "note": "z-score +1.06"
         }
       ]
     },
@@ -800,347 +497,68 @@
       "name": "Nasdaq 100",
       "ticker": "QQQ",
       "category": "etf",
-      "score": 46,
+      "score": 50,
       "direction": "HOLD",
       "buy_votes": 3,
-      "sell_votes": 4,
-      "hold_votes": 6,
-      "confidence": -0.077,
-      "kelly_size": 0.0,
-      "price": 680.84,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": 1,
-          "value": 1.35,
-          "note": "price +1.4% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 1,
-          "value": 5.81,
-          "note": "MACD +5.8 hist +1.6"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 60.2,
-          "note": "RSI 60.2"
-        },
-        {
-          "model": "bollinger",
-          "vote": -1,
-          "value": 0.863,
-          "note": "%B 0.86 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": -1,
-          "value": 95.5,
-          "note": "Stoch %K 95.5"
-        },
-        {
-          "model": "roc10",
-          "vote": 1,
-          "value": 7.81,
-          "note": "10-day ROC +7.8%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": 0,
-          "value": 0.123,
-          "note": "slope +0.123%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.39,
-          "note": "vol ratio 0.39x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -5.826,
-          "note": "vol slope -5.83%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 0,
-          "value": 2.15,
-          "note": "ATR 2.15% (volatile)"
-        },
-        {
-          "model": "range_pos",
-          "vote": -1,
-          "value": 0.99,
-          "note": "range position 99%"
-        },
-        {
-          "model": "candle",
-          "vote": 0,
-          "value": 0.36,
-          "note": "indecisive candle 36%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 1.45,
-          "note": "z-score +1.45"
-        }
-      ]
-    },
-    {
-      "name": "AMD",
-      "ticker": "AMD",
-      "category": "stock",
-      "score": 46,
-      "direction": "HOLD",
-      "buy_votes": 2,
       "sell_votes": 3,
-      "hold_votes": 8,
-      "confidence": -0.077,
+      "hold_votes": 7,
+      "confidence": 0.0,
       "kelly_size": 0.0,
-      "price": 481.1,
+      "price": 678.67,
       "votes": [
         {
           "model": "ma50_cross",
-          "vote": 0,
-          "value": -0.89,
-          "note": "price -0.9% vs 50-MA"
+          "vote": 1,
+          "value": 1.17,
+          "note": "price +1.2% vs 50-MA"
         },
         {
           "model": "macd",
           "vote": 0,
-          "value": -0.73,
-          "note": "MACD -0.7 hist +0.4"
+          "value": 5.74,
+          "note": "MACD +5.7 hist -0.1"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 55.6,
-          "note": "RSI 55.6"
+          "value": 64.0,
+          "note": "RSI 64.0"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.7,
-          "note": "%B 0.70 (0=lower, 1=upper)"
+          "value": 0.799,
+          "note": "%B 0.80 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
-          "vote": 0,
-          "value": 69.4,
-          "note": "Stoch %K 69.4"
+          "vote": -1,
+          "value": 91.7,
+          "note": "Stoch %K 91.7"
         },
         {
           "model": "roc10",
           "vote": 1,
-          "value": 18.08,
-          "note": "10-day ROC +18.1%"
+          "value": 6.13,
+          "note": "10-day ROC +6.1%"
         },
         {
           "model": "trend_slope",
           "vote": 1,
-          "value": 0.617,
-          "note": "slope +0.617%/day"
+          "value": 0.157,
+          "note": "slope +0.157%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.34,
-          "note": "vol ratio 0.34x price \u2193"
+          "value": 0.64,
+          "note": "vol ratio 0.64x price \u2193"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -5.23,
-          "note": "vol slope -5.23%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": -1,
-          "value": 6.19,
-          "note": "ATR 6.19% (volatile)"
-        },
-        {
-          "model": "range_pos",
-          "vote": -1,
-          "value": 0.762,
-          "note": "range position 76%"
-        },
-        {
-          "model": "candle",
-          "vote": 0,
-          "value": 0.25,
-          "note": "indecisive candle 25%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 0.8,
-          "note": "z-score +0.80"
-        }
-      ]
-    },
-    {
-      "name": "Exxon",
-      "ticker": "XOM",
-      "category": "stock",
-      "score": 42,
-      "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 3,
-      "hold_votes": 9,
-      "confidence": -0.154,
-      "kelly_size": 0.0,
-      "price": 160.16,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": -1,
-          "value": -3.26,
-          "note": "price -3.3% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -0.64,
-          "note": "MACD -0.6 hist +1.4"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 46.6,
-          "note": "RSI 46.6"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.611,
-          "note": "%B 0.61 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": 0,
-          "value": 75.3,
-          "note": "Stoch %K 75.3"
-        },
-        {
-          "model": "roc10",
-          "vote": 0,
-          "value": -0.53,
-          "note": "10-day ROC -0.5%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": -1,
-          "value": -0.288,
-          "note": "slope -0.288%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.33,
-          "note": "vol ratio 0.33x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -6.046,
-          "note": "vol slope -6.05%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 0,
-          "value": 2.07,
-          "note": "ATR 2.07% (volatile)"
-        },
-        {
-          "model": "range_pos",
-          "vote": 0,
-          "value": 0.712,
-          "note": "range position 71%"
-        },
-        {
-          "model": "candle",
-          "vote": 1,
-          "value": 0.66,
-          "note": "bullish body 66%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 0.44,
-          "note": "z-score +0.44"
-        }
-      ]
-    },
-    {
-      "name": "Wheat",
-      "ticker": "ZW=F",
-      "category": "ag",
-      "score": 40,
-      "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 4,
-      "hold_votes": 10,
-      "confidence": -0.2,
-      "kelly_size": 0.0,
-      "price": 550.25,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": -1,
-          "value": -5.63,
-          "note": "price -5.6% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -6.99,
-          "note": "MACD -7.0 hist +2.3"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 46.9,
-          "note": "RSI 46.9"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.45,
-          "note": "%B 0.45 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": 0,
-          "value": 61.4,
-          "note": "Stoch %K 61.4"
-        },
-        {
-          "model": "roc10",
-          "vote": 0,
-          "value": 1.71,
-          "note": "10-day ROC +1.7%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": 0,
-          "value": -0.133,
-          "note": "slope -0.133%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": -1,
-          "value": 1.55,
-          "note": "vol ratio 1.55x price \u2193"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -0.532,
-          "note": "vol slope -0.53%/day"
+          "value": -6.585,
+          "note": "vol slope -6.58%/day"
         },
         {
           "model": "atr_regime",
@@ -1150,21 +568,219 @@
         },
         {
           "model": "range_pos",
-          "vote": 0,
-          "value": 0.432,
-          "note": "range position 43%"
+          "vote": -1,
+          "value": 0.917,
+          "note": "range position 92%"
         },
         {
           "model": "candle",
-          "vote": -1,
-          "value": 0.73,
-          "note": "bearish body 73%"
+          "vote": 0,
+          "value": 0.34,
+          "note": "indecisive candle 34%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": -0.2,
-          "note": "z-score -0.20"
+          "value": 1.2,
+          "note": "z-score +1.20"
+        }
+      ]
+    },
+    {
+      "name": "Corn",
+      "ticker": "ZC=F",
+      "category": "ag",
+      "score": 50,
+      "direction": "HOLD",
+      "buy_votes": 4,
+      "sell_votes": 4,
+      "hold_votes": 7,
+      "confidence": 0.0,
+      "kelly_size": 0.0,
+      "price": 440.25,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -1.11,
+          "note": "price -1.1% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": -1,
+          "value": -0.24,
+          "note": "MACD -0.2 hist -1.7"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 48.0,
+          "note": "RSI 48.0"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.467,
+          "note": "%B 0.47 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": 0,
+          "value": 68.8,
+          "note": "Stoch %K 68.8"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 3.04,
+          "note": "10-day ROC +3.0%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": 0,
+          "value": -0.008,
+          "note": "slope -0.008%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.1,
+          "note": "vol ratio 0.10x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -9.146,
+          "note": "vol slope -9.15%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.94,
+          "note": "ATR 1.94% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 0,
+          "value": 0.642,
+          "note": "range position 64%"
+        },
+        {
+          "model": "candle",
+          "vote": 1,
+          "value": 0.64,
+          "note": "bullish body 64%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": -0.13,
+          "note": "z-score -0.13"
+        },
+        {
+          "model": "cot_extreme",
+          "vote": 1,
+          "value": 0.0,
+          "note": "funds near max-short (0% of 1y range) \u2014 squeeze fuel"
+        },
+        {
+          "model": "cot_momentum",
+          "vote": -1,
+          "value": -6.3,
+          "note": "funds cut -6.3pp of OI in 4wk \u2014 liquidating"
+        }
+      ]
+    },
+    {
+      "name": "Wheat",
+      "ticker": "ZW=F",
+      "category": "ag",
+      "score": 47,
+      "direction": "HOLD",
+      "buy_votes": 2,
+      "sell_votes": 3,
+      "hold_votes": 10,
+      "confidence": -0.067,
+      "kelly_size": 0.0,
+      "price": 540.0,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -6.98,
+          "note": "price -7.0% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": -1,
+          "value": -8.04,
+          "note": "MACD -8.0 hist -1.0"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 44.8,
+          "note": "RSI 44.8"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.223,
+          "note": "%B 0.22 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": 0,
+          "value": 32.1,
+          "note": "Stoch %K 32.1"
+        },
+        {
+          "model": "roc10",
+          "vote": 0,
+          "value": 0.98,
+          "note": "10-day ROC +1.0%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": 0,
+          "value": -0.125,
+          "note": "slope -0.125%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.07,
+          "note": "vol ratio 0.07x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -14.708,
+          "note": "vol slope -14.71%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 0,
+          "value": 2.24,
+          "note": "ATR 2.24% (volatile)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 1,
+          "value": 0.226,
+          "note": "range position 23%"
+        },
+        {
+          "model": "candle",
+          "vote": 0,
+          "value": 0.12,
+          "note": "indecisive candle 12%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": -1.11,
+          "note": "z-score -1.11"
         },
         {
           "model": "cot_extreme",
@@ -1181,146 +797,437 @@
       ]
     },
     {
-      "name": "Nvidia",
-      "ticker": "NVDA",
-      "category": "stock",
-      "score": 38,
+      "name": "Feeder Cattle",
+      "ticker": "GF=F",
+      "category": "ag",
+      "score": 47,
       "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 4,
-      "hold_votes": 8,
-      "confidence": -0.231,
+      "buy_votes": 2,
+      "sell_votes": 3,
+      "hold_votes": 10,
+      "confidence": -0.067,
       "kelly_size": 0.0,
-      "price": 141.83,
+      "price": 324.35,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": -1,
-          "value": -15.08,
-          "note": "price -15.1% vs 50-MA"
+          "value": -2.46,
+          "note": "price -2.5% vs 50-MA"
         },
         {
           "model": "macd",
           "vote": 0,
-          "value": -3.87,
-          "note": "MACD -3.9 hist +2.1"
+          "value": -2.6,
+          "note": "MACD -2.6 hist +0.5"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 52.3,
-          "note": "RSI 52.3"
+          "value": 46.8,
+          "note": "RSI 46.8"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.601,
-          "note": "%B 0.60 (0=lower, 1=upper)"
+          "value": 0.522,
+          "note": "%B 0.52 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
-          "vote": -1,
-          "value": 85.2,
-          "note": "Stoch %K 85.2"
+          "vote": 0,
+          "value": 60.9,
+          "note": "Stoch %K 60.9"
         },
         {
           "model": "roc10",
-          "vote": 1,
-          "value": 12.95,
-          "note": "10-day ROC +12.9%"
+          "vote": 0,
+          "value": 1.05,
+          "note": "10-day ROC +1.1%"
         },
         {
           "model": "trend_slope",
-          "vote": -1,
-          "value": -0.577,
-          "note": "slope -0.577%/day"
+          "vote": 0,
+          "value": -0.086,
+          "note": "slope -0.086%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.42,
-          "note": "vol ratio 0.42x price \u2191"
+          "value": 0.76,
+          "note": "vol ratio 0.76x price \u2193"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -5.091,
-          "note": "vol slope -5.09%/day"
+          "value": -10.499,
+          "note": "vol slope -10.50%/day"
         },
         {
           "model": "atr_regime",
-          "vote": 0,
-          "value": 4.98,
-          "note": "ATR 4.98% (volatile)"
+          "vote": 1,
+          "value": 1.71,
+          "note": "ATR 1.71% (calm)"
         },
         {
           "model": "range_pos",
           "vote": 0,
-          "value": 0.569,
-          "note": "range position 57%"
+          "value": 0.48,
+          "note": "range position 48%"
         },
         {
           "model": "candle",
           "vote": 0,
-          "value": 0.49,
-          "note": "indecisive candle 49%"
+          "value": 0.22,
+          "note": "indecisive candle 22%"
         },
         {
           "model": "zscore",
           "vote": 0,
-          "value": 0.4,
-          "note": "z-score +0.40"
+          "value": 0.09,
+          "note": "z-score +0.09"
+        },
+        {
+          "model": "cot_extreme",
+          "vote": 1,
+          "value": 0.09,
+          "note": "funds near max-short (9% of 1y range) \u2014 squeeze fuel"
+        },
+        {
+          "model": "cot_momentum",
+          "vote": -1,
+          "value": -3.8,
+          "note": "funds cut -3.8pp of OI in 4wk \u2014 liquidating"
         }
       ]
     },
     {
-      "name": "JPMorgan",
-      "ticker": "JPM",
-      "category": "stock",
-      "score": 38,
+      "name": "Bitcoin",
+      "ticker": "BTC-USD",
+      "category": "crypto",
+      "score": 46,
       "direction": "HOLD",
-      "buy_votes": 0,
+      "buy_votes": 2,
       "sell_votes": 3,
-      "hold_votes": 10,
-      "confidence": -0.231,
+      "hold_votes": 8,
+      "confidence": -0.077,
       "kelly_size": 0.0,
-      "price": 311.5,
+      "price": 49021.85,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": -1,
-          "value": -4.0,
-          "note": "price -4.0% vs 50-MA"
+          "value": -10.92,
+          "note": "price -10.9% vs 50-MA"
         },
         {
           "model": "macd",
           "vote": 0,
-          "value": -4.54,
-          "note": "MACD -4.5 hist +2.0"
+          "value": -378.27,
+          "note": "MACD -378.3 hist +1167.3"
         },
         {
           "model": "rsi14",
           "vote": 0,
-          "value": 43.8,
-          "note": "RSI 43.8"
+          "value": 61.5,
+          "note": "RSI 61.5"
         },
         {
           "model": "bollinger",
           "vote": 0,
-          "value": 0.543,
-          "note": "%B 0.54 (0=lower, 1=upper)"
+          "value": 0.746,
+          "note": "%B 0.75 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": -1,
+          "value": 80.1,
+          "note": "Stoch %K 80.1"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 7.26,
+          "note": "10-day ROC +7.3%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": 1,
+          "value": 0.231,
+          "note": "slope +0.231%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.81,
+          "note": "vol ratio 0.81x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": 0,
+          "value": -0.413,
+          "note": "vol slope -0.41%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 0,
+          "value": 4.4,
+          "note": "ATR 4.40% (volatile)"
+        },
+        {
+          "model": "range_pos",
+          "vote": -1,
+          "value": 0.766,
+          "note": "range position 77%"
+        },
+        {
+          "model": "candle",
+          "vote": 0,
+          "value": 0.15,
+          "note": "indecisive candle 15%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.98,
+          "note": "z-score +0.98"
+        }
+      ]
+    },
+    {
+      "name": "Walmart",
+      "ticker": "WMT",
+      "category": "stock",
+      "score": 46,
+      "direction": "HOLD",
+      "buy_votes": 1,
+      "sell_votes": 2,
+      "hold_votes": 10,
+      "confidence": -0.077,
+      "kelly_size": 0.0,
+      "price": 124.33,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": 0,
+          "value": -0.11,
+          "note": "price -0.1% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -1.29,
+          "note": "MACD -1.3 hist +0.2"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 45.7,
+          "note": "RSI 45.7"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.518,
+          "note": "%B 0.52 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
           "vote": 0,
-          "value": 77.8,
-          "note": "Stoch %K 77.8"
+          "value": 73.2,
+          "note": "Stoch %K 73.2"
         },
         {
           "model": "roc10",
           "vote": 0,
-          "value": 2.74,
-          "note": "10-day ROC +2.7%"
+          "value": 0.13,
+          "note": "10-day ROC +0.1%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": -1,
+          "value": -0.243,
+          "note": "slope -0.243%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.77,
+          "note": "vol ratio 0.77x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -2.743,
+          "note": "vol slope -2.74%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.71,
+          "note": "ATR 1.71% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 0,
+          "value": 0.414,
+          "note": "range position 41%"
+        },
+        {
+          "model": "candle",
+          "vote": 0,
+          "value": 0.47,
+          "note": "indecisive candle 47%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.07,
+          "note": "z-score +0.07"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "category": "stock",
+      "score": 42,
+      "direction": "HOLD",
+      "buy_votes": 1,
+      "sell_votes": 3,
+      "hold_votes": 9,
+      "confidence": -0.154,
+      "kelly_size": 0.0,
+      "price": 463.73,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -6.06,
+          "note": "price -6.1% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -11.13,
+          "note": "MACD -11.1 hist +0.8"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 52.1,
+          "note": "RSI 52.1"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.62,
+          "note": "%B 0.62 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": 0,
+          "value": 76.2,
+          "note": "Stoch %K 76.2"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 5.41,
+          "note": "10-day ROC +5.4%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": -1,
+          "value": -0.235,
+          "note": "slope -0.235%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.41,
+          "note": "vol ratio 0.41x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -11.233,
+          "note": "vol slope -11.23%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 0,
+          "value": 2.83,
+          "note": "ATR 2.83% (volatile)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 0,
+          "value": 0.551,
+          "note": "range position 55%"
+        },
+        {
+          "model": "candle",
+          "vote": 0,
+          "value": 0.4,
+          "note": "indecisive candle 40%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.48,
+          "note": "z-score +0.48"
+        }
+      ]
+    },
+    {
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "category": "stock",
+      "score": 42,
+      "direction": "HOLD",
+      "buy_votes": 2,
+      "sell_votes": 4,
+      "hold_votes": 7,
+      "confidence": -0.154,
+      "kelly_size": 0.0,
+      "price": 141.85,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -14.3,
+          "note": "price -14.3% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -3.37,
+          "note": "MACD -3.4 hist +0.5"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 59.6,
+          "note": "RSI 59.6"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.615,
+          "note": "%B 0.61 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": -1,
+          "value": 85.3,
+          "note": "Stoch %K 85.3"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 11.23,
+          "note": "10-day ROC +11.2%"
         },
         {
           "model": "trend_slope",
@@ -1331,224 +1238,131 @@
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.25,
-          "note": "vol ratio 0.25x price \u2191"
+          "value": 0.53,
+          "note": "vol ratio 0.53x price \u2191"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -7.126,
-          "note": "vol slope -7.13%/day"
+          "value": -7.788,
+          "note": "vol slope -7.79%/day"
         },
         {
           "model": "atr_regime",
           "vote": 0,
-          "value": 2.03,
-          "note": "ATR 2.03% (volatile)"
+          "value": 4.59,
+          "note": "ATR 4.59% (volatile)"
         },
         {
           "model": "range_pos",
           "vote": 0,
-          "value": 0.56,
+          "value": 0.569,
+          "note": "range position 57%"
+        },
+        {
+          "model": "candle",
+          "vote": 1,
+          "value": 0.7,
+          "note": "bullish body 70%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.46,
+          "note": "z-score +0.46"
+        }
+      ]
+    },
+    {
+      "name": "JPMorgan",
+      "ticker": "JPM",
+      "category": "stock",
+      "score": 42,
+      "direction": "HOLD",
+      "buy_votes": 2,
+      "sell_votes": 4,
+      "hold_votes": 7,
+      "confidence": -0.154,
+      "kelly_size": 0.0,
+      "price": 311.42,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -3.88,
+          "note": "price -3.9% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -4.51,
+          "note": "MACD -4.5 hist +0.0"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 46.5,
+          "note": "RSI 46.5"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.558,
+          "note": "%B 0.56 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": -1,
+          "value": 84.8,
+          "note": "Stoch %K 84.8"
+        },
+        {
+          "model": "roc10",
+          "vote": 0,
+          "value": 2.81,
+          "note": "10-day ROC +2.8%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": -1,
+          "value": -0.313,
+          "note": "slope -0.313%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.48,
+          "note": "vol ratio 0.48x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -12.186,
+          "note": "vol slope -12.19%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.97,
+          "note": "ATR 1.97% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 0,
+          "value": 0.558,
           "note": "range position 56%"
         },
         {
           "model": "candle",
-          "vote": 0,
-          "value": 0.41,
-          "note": "indecisive candle 41%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
-          "value": 0.17,
-          "note": "z-score +0.17"
-        }
-      ]
-    },
-    {
-      "name": "Bitcoin",
-      "ticker": "BTC-USD",
-      "category": "crypto",
-      "score": 35,
-      "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 5,
-      "hold_votes": 7,
-      "confidence": -0.308,
-      "kelly_size": 0.0,
-      "price": 49829.13,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": -1,
-          "value": -11.97,
-          "note": "price -12.0% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": 0,
-          "value": -2038.64,
-          "note": "MACD -2038.6 hist +204.8"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 58.9,
-          "note": "RSI 58.9"
-        },
-        {
-          "model": "bollinger",
-          "vote": -1,
-          "value": 0.943,
-          "note": "%B 0.94 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": -1,
-          "value": 98.9,
-          "note": "Stoch %K 98.9"
-        },
-        {
-          "model": "roc10",
           "vote": 1,
-          "value": 12.65,
-          "note": "10-day ROC +12.6%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": 0,
-          "value": 0.028,
-          "note": "slope +0.028%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.84,
-          "note": "vol ratio 0.84x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": 0,
-          "value": 0.492,
-          "note": "vol slope +0.49%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 0,
-          "value": 4.51,
-          "note": "ATR 4.51% (volatile)"
-        },
-        {
-          "model": "range_pos",
-          "vote": -1,
-          "value": 0.882,
-          "note": "range position 88%"
-        },
-        {
-          "model": "candle",
-          "vote": 0,
-          "value": 0.14,
-          "note": "indecisive candle 14%"
-        },
-        {
-          "model": "zscore",
-          "vote": -1,
-          "value": 1.77,
-          "note": "z-score +1.77"
-        }
-      ]
-    },
-    {
-      "name": "Microsoft",
-      "ticker": "MSFT",
-      "category": "stock",
-      "score": 35,
-      "direction": "HOLD",
-      "buy_votes": 1,
-      "sell_votes": 5,
-      "hold_votes": 7,
-      "confidence": -0.308,
-      "kelly_size": 0.0,
-      "price": 466.63,
-      "votes": [
-        {
-          "model": "ma50_cross",
-          "vote": -1,
-          "value": -5.76,
-          "note": "price -5.8% vs 50-MA"
-        },
-        {
-          "model": "macd",
-          "vote": -1,
-          "value": -11.97,
-          "note": "MACD -12.0 hist -0.9"
-        },
-        {
-          "model": "rsi14",
-          "vote": 0,
-          "value": 56.6,
-          "note": "RSI 56.6"
-        },
-        {
-          "model": "bollinger",
-          "vote": 0,
-          "value": 0.628,
-          "note": "%B 0.63 (0=lower, 1=upper)"
-        },
-        {
-          "model": "stochastic",
-          "vote": -1,
-          "value": 81.1,
-          "note": "Stoch %K 81.1"
-        },
-        {
-          "model": "roc10",
-          "vote": 1,
-          "value": 5.67,
-          "note": "10-day ROC +5.7%"
-        },
-        {
-          "model": "trend_slope",
-          "vote": -1,
-          "value": -0.381,
-          "note": "slope -0.381%/day"
-        },
-        {
-          "model": "volume_surge",
-          "vote": 0,
-          "value": 0.26,
-          "note": "vol ratio 0.26x price \u2191"
-        },
-        {
-          "model": "volume_trend",
-          "vote": -1,
-          "value": -6.999,
-          "note": "vol slope -7.00%/day"
-        },
-        {
-          "model": "atr_regime",
-          "vote": 0,
-          "value": 2.88,
-          "note": "ATR 2.88% (volatile)"
-        },
-        {
-          "model": "range_pos",
-          "vote": 0,
-          "value": 0.586,
-          "note": "range position 59%"
-        },
-        {
-          "model": "candle",
-          "vote": 0,
-          "value": 0.31,
-          "note": "indecisive candle 31%"
-        },
-        {
-          "model": "zscore",
-          "vote": 0,
           "value": 0.51,
-          "note": "z-score +0.51"
+          "note": "bullish body 51%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.23,
+          "note": "z-score +0.23"
         }
       ]
     },
@@ -1556,80 +1370,80 @@
       "name": "Ethereum",
       "ticker": "ETH-USD",
       "category": "crypto",
-      "score": 27,
+      "score": 38,
       "direction": "SELL",
-      "buy_votes": 2,
-      "sell_votes": 8,
-      "hold_votes": 3,
-      "confidence": -0.462,
-      "kelly_size": 0.1154,
-      "price": 1584.96,
+      "buy_votes": 3,
+      "sell_votes": 6,
+      "hold_votes": 4,
+      "confidence": -0.231,
+      "kelly_size": 0.0577,
+      "price": 1580.0,
       "votes": [
         {
           "model": "ma50_cross",
           "vote": -1,
-          "value": -4.67,
-          "note": "price -4.7% vs 50-MA"
+          "value": -2.8,
+          "note": "price -2.8% vs 50-MA"
         },
         {
           "model": "macd",
-          "vote": -1,
-          "value": -16.68,
-          "note": "MACD -16.7 hist -5.4"
+          "vote": 1,
+          "value": 15.3,
+          "note": "MACD +15.3 hist +19.9"
         },
         {
           "model": "rsi14",
-          "vote": 0,
-          "value": 62.3,
-          "note": "RSI 62.3"
+          "vote": -1,
+          "value": 71.2,
+          "note": "RSI 71.2"
         },
         {
           "model": "bollinger",
-          "vote": -1,
-          "value": 0.93,
-          "note": "%B 0.93 (0=lower, 1=upper)"
+          "vote": 0,
+          "value": 0.794,
+          "note": "%B 0.79 (0=lower, 1=upper)"
         },
         {
           "model": "stochastic",
           "vote": -1,
-          "value": 94.6,
-          "note": "Stoch %K 94.6"
+          "value": 86.4,
+          "note": "Stoch %K 86.4"
         },
         {
           "model": "roc10",
           "vote": 1,
-          "value": 14.89,
-          "note": "10-day ROC +14.9%"
+          "value": 4.3,
+          "note": "10-day ROC +4.3%"
         },
         {
           "model": "trend_slope",
           "vote": 1,
-          "value": 0.466,
-          "note": "slope +0.466%/day"
+          "value": 0.582,
+          "note": "slope +0.582%/day"
         },
         {
           "model": "volume_surge",
           "vote": 0,
-          "value": 0.78,
-          "note": "vol ratio 0.78x price \u2191"
+          "value": 0.76,
+          "note": "vol ratio 0.76x price \u2191"
         },
         {
           "model": "volume_trend",
           "vote": -1,
-          "value": -1.646,
-          "note": "vol slope -1.65%/day"
+          "value": -3.133,
+          "note": "vol slope -3.13%/day"
         },
         {
           "model": "atr_regime",
           "vote": -1,
-          "value": 5.26,
-          "note": "ATR 5.26% (volatile)"
+          "value": 5.08,
+          "note": "ATR 5.08% (volatile)"
         },
         {
           "model": "range_pos",
           "vote": -1,
-          "value": 0.954,
-          "note": "range position 95%"
+          "value": 0.864,
+          "note": "range position 86%"
         },
         {
           "model": "candle",
@@ -1639,9 +1453,195 @@
         },
         {
           "model": "zscore",
+          "vote": 0,
+          "value": 1.18,
+          "note": "z-score +1.18"
+        }
+      ]
+    },
+    {
+      "name": "Apple",
+      "ticker": "AAPL",
+      "category": "stock",
+      "score": 38,
+      "direction": "HOLD",
+      "buy_votes": 1,
+      "sell_votes": 4,
+      "hold_votes": 8,
+      "confidence": -0.231,
+      "kelly_size": 0.0,
+      "price": 343.76,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": 0,
+          "value": -0.54,
+          "note": "price -0.5% vs 50-MA"
+        },
+        {
+          "model": "macd",
           "vote": -1,
-          "value": 1.72,
-          "note": "z-score +1.72"
+          "value": -3.28,
+          "note": "MACD -3.3 hist -0.6"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 44.7,
+          "note": "RSI 44.7"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.532,
+          "note": "%B 0.53 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": 0,
+          "value": 65.3,
+          "note": "Stoch %K 65.3"
+        },
+        {
+          "model": "roc10",
+          "vote": 0,
+          "value": 1.51,
+          "note": "10-day ROC +1.5%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": -1,
+          "value": -0.216,
+          "note": "slope -0.216%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.53,
+          "note": "vol ratio 0.53x price \u2193"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -9.478,
+          "note": "vol slope -9.48%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.84,
+          "note": "ATR 1.84% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": 0,
+          "value": 0.566,
+          "note": "range position 57%"
+        },
+        {
+          "model": "candle",
+          "vote": -1,
+          "value": 0.6,
+          "note": "bearish body 60%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.13,
+          "note": "z-score +0.13"
+        }
+      ]
+    },
+    {
+      "name": "Exxon",
+      "ticker": "XOM",
+      "category": "stock",
+      "score": 38,
+      "direction": "HOLD",
+      "buy_votes": 2,
+      "sell_votes": 5,
+      "hold_votes": 6,
+      "confidence": -0.231,
+      "kelly_size": 0.0,
+      "price": 161.4,
+      "votes": [
+        {
+          "model": "ma50_cross",
+          "vote": -1,
+          "value": -2.37,
+          "note": "price -2.4% vs 50-MA"
+        },
+        {
+          "model": "macd",
+          "vote": 0,
+          "value": -0.31,
+          "note": "MACD -0.3 hist +0.3"
+        },
+        {
+          "model": "rsi14",
+          "vote": 0,
+          "value": 48.9,
+          "note": "RSI 48.9"
+        },
+        {
+          "model": "bollinger",
+          "vote": 0,
+          "value": 0.665,
+          "note": "%B 0.66 (0=lower, 1=upper)"
+        },
+        {
+          "model": "stochastic",
+          "vote": -1,
+          "value": 84.4,
+          "note": "Stoch %K 84.4"
+        },
+        {
+          "model": "roc10",
+          "vote": 1,
+          "value": 5.81,
+          "note": "10-day ROC +5.8%"
+        },
+        {
+          "model": "trend_slope",
+          "vote": -1,
+          "value": -0.231,
+          "note": "slope -0.231%/day"
+        },
+        {
+          "model": "volume_surge",
+          "vote": 0,
+          "value": 0.73,
+          "note": "vol ratio 0.73x price \u2191"
+        },
+        {
+          "model": "volume_trend",
+          "vote": -1,
+          "value": -7.147,
+          "note": "vol slope -7.15%/day"
+        },
+        {
+          "model": "atr_regime",
+          "vote": 1,
+          "value": 1.98,
+          "note": "ATR 1.98% (calm)"
+        },
+        {
+          "model": "range_pos",
+          "vote": -1,
+          "value": 0.772,
+          "note": "range position 77%"
+        },
+        {
+          "model": "candle",
+          "vote": 0,
+          "value": 0.09,
+          "note": "indecisive candle 9%"
+        },
+        {
+          "model": "zscore",
+          "vote": 0,
+          "value": 0.66,
+          "note": "z-score +0.66"
         }
       ]
     }
