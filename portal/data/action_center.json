@@ -1,23 +1,53 @@
 {
-  "built_at": "2026-12-30T01:10:33.778965",
-  "range_scanned_at": "2026-12-30T01:10:15.547172",
-  "income_scanned_at": "2026-12-30T01:10:22.326520",
-  "study_scanned_at": "2026-12-30T01:10:33.778965",
+  "built_at": "2026-12-30T20:23:12.799859",
+  "range_scanned_at": "2026-12-30T20:22:49.030096",
+  "income_scanned_at": "2026-12-30T20:22:58.826036",
+  "study_scanned_at": "2026-12-30T20:23:12.799859",
   "summary": {
-    "trade_entries": 0,
+    "trade_entries": 3,
     "range_watches": 0,
     "income_candidates": 10,
     "study_items": 3
   },
   "actions": [
     {
+      "type": "TRADE ENTRY",
+      "symbol": "BKNG",
+      "priority": 96,
+      "action": "Review buy zone",
+      "status": "Paper bot will recheck before any order",
+      "detail": "Entry $144.65-$148.22 | target $158.92 | stop $141.76",
+      "risk": "3.4% to stop",
+      "source": "20-day range"
+    },
+    {
+      "type": "TRADE ENTRY",
+      "symbol": "CL",
+      "priority": 72,
+      "action": "Review buy zone",
+      "status": "Paper bot will recheck before any order",
+      "detail": "Entry $92.93-$94.80 | target $100.41 | stop $91.07",
+      "risk": "3.6% to stop",
+      "source": "20-day range"
+    },
+    {
+      "type": "TRADE ENTRY",
+      "symbol": "VRTX",
+      "priority": 71,
+      "action": "Review buy zone",
+      "status": "Paper bot will recheck before any order",
+      "detail": "Entry $512.55-$521.52 | target $548.42 | stop $502.30",
+      "risk": "2.4% to stop",
+      "source": "20-day range"
+    },
+    {
       "type": "INCOME WATCH",
       "symbol": "CRT",
       "priority": 100,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 6.85% | avg/mo $0.078 | paid 12/12 months",
-      "risk": "4.8% 52w drawdown",
+      "detail": "Yield 6.75% | avg/mo $0.078 | paid 12/12 months",
+      "risk": "3.4% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -26,8 +56,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 7.20% | avg/mo $0.362 | paid 12/12 months",
-      "risk": "6.5% 52w drawdown",
+      "detail": "Yield 7.28% | avg/mo $0.362 | paid 12/12 months",
+      "risk": "7.5% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -36,18 +66,8 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 6.05% | avg/mo $0.306 | paid 12/12 months",
-      "risk": "5.5% 52w drawdown",
-      "source": "monthly dividend"
-    },
-    {
-      "type": "INCOME WATCH",
-      "symbol": "APLE",
-      "priority": 93,
-      "action": "Review for income list",
-      "status": "Alert only, no auto-buy",
-      "detail": "Yield 5.10% | avg/mo $0.080 | paid 12/12 months",
-      "risk": "7.3% 52w drawdown",
+      "detail": "Yield 6.15% | avg/mo $0.306 | paid 12/12 months",
+      "risk": "7.2% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -56,8 +76,18 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 5.05% | avg/mo $0.190 | paid 12/12 months",
-      "risk": "2.6% 52w drawdown",
+      "detail": "Yield 5.15% | avg/mo $0.190 | paid 12/12 months",
+      "risk": "4.5% 52w drawdown",
+      "source": "monthly dividend"
+    },
+    {
+      "type": "INCOME WATCH",
+      "symbol": "APLE",
+      "priority": 93,
+      "action": "Review for income list",
+      "status": "Alert only, no auto-buy",
+      "detail": "Yield 5.11% | avg/mo $0.080 | paid 12/12 months",
+      "risk": "7.5% 52w drawdown",
       "source": "monthly dividend"
     },
     {
@@ -66,38 +96,38 @@
       "priority": 93,
       "action": "Review for income list",
       "status": "Alert only, no auto-buy",
-      "detail": "Yield 4.76% | avg/mo $0.205 | paid 12/12 months",
-      "risk": "3.5% 52w drawdown",
+      "detail": "Yield 4.83% | avg/mo $0.205 | paid 12/12 months",
+      "risk": "4.8% 52w drawdown",
       "source": "monthly dividend"
     },
     {
       "type": "STUDY WATCH",
       "symbol": "EIX",
       "priority": 84,
-      "action": "EXIT",
-      "status": "Study list alert, manual review",
-      "detail": "at/above the ceiling \u2014 take profits, no new longs",
-      "risk": "pos 93.4%",
-      "source": "GitHub issue #5 study list"
-    },
-    {
-      "type": "STUDY WATCH",
-      "symbol": "TECL",
-      "priority": 46,
       "action": "WAIT",
       "status": "Study list alert, manual review",
       "detail": "mid-range, no edge yet",
-      "risk": "pos 74.3%",
+      "risk": "pos 71.0%",
       "source": "GitHub issue #5 study list"
     },
     {
       "type": "STUDY WATCH",
       "symbol": "ERX",
-      "priority": 27,
+      "priority": 52,
       "action": "EXIT",
       "status": "Study list alert, manual review",
       "detail": "at/above the ceiling \u2014 take profits, no new longs",
-      "risk": "pos 75.6%",
+      "risk": "pos 77.4%",
+      "source": "GitHub issue #5 study list"
+    },
+    {
+      "type": "STUDY WATCH",
+      "symbol": "TECL",
+      "priority": 20,
+      "action": "WAIT",
+      "status": "Study list alert, manual review",
+      "detail": "mid-range, no edge yet",
+      "risk": "pos 60.3%",
       "source": "GitHub issue #5 study list"
     }
   ]
