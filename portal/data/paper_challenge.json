@@ -1,52 +1,42 @@
 {
-  "updated_at": "2026-12-31T00:52:12.898767",
+  "updated_at": "2026-12-31T20:39:04.980584",
   "mode": "paper_challenge",
   "status": "OPEN",
   "starting_cash": 1000.0,
   "target_equity": 2000.0,
-  "cash": 21.83,
-  "equity": 1177.37,
-  "return_pct": 17.74,
-  "progress_to_double_pct": 17.74,
+  "cash": 6.82,
+  "equity": 1167.4,
+  "return_pct": 16.74,
+  "progress_to_double_pct": 16.74,
   "benchmark": {
     "symbol": "SPY",
     "start_price": 744.39,
-    "last_price": 729.61,
+    "last_price": 723.22,
     "shares": 1.343382,
-    "equity": 980.14,
-    "return_pct": -1.99,
+    "equity": 971.56,
+    "return_pct": -2.84,
     "method": "Buy-and-hold SPY from paper challenge start"
   },
   "vs_benchmark": {
-    "equity_delta": 197.23,
-    "return_delta_pct": 19.73,
+    "equity_delta": 195.84,
+    "return_delta_pct": 19.58,
     "leader": "RangeBot"
   },
   "positions": {
     "PLD": {
       "qty": 2.202153,
       "entry_price": 125.535,
-      "last_price": 129.58,
+      "last_price": 127.945,
       "stop": 120.96,
       "target": 136.31,
       "entry_time": "2026-10-22T18:06:49.733577",
       "ma20_at_entry": 129.0868,
       "source": "20-day range BUY"
     },
-    "HD": {
-      "qty": 0.866399,
-      "entry_price": 328.54,
-      "last_price": 324.49,
-      "stop": 321.59,
-      "target": 363.36,
-      "entry_time": "2026-12-16T21:52:52.535461",
-      "ma20_at_entry": 346.6551,
-      "source": "20-day range BUY"
-    },
     "BKNG": {
       "qty": 2.009089,
       "entry_price": 146.86,
-      "last_price": 146.78,
+      "last_price": 146.225,
       "stop": 141.76,
       "target": 158.92,
       "entry_time": "2026-12-30T20:23:13.569999",
@@ -56,35 +46,25 @@
     "CL": {
       "qty": 3.122603,
       "entry_price": 94.49,
-      "last_price": 94.2,
+      "last_price": 93.895,
       "stop": 91.07,
       "target": 100.41,
       "entry_time": "2026-12-30T20:23:13.569999",
       "ma20_at_entry": 96.513,
       "source": "20-day range BUY"
+    },
+    "MRK": {
+      "qty": 2.130597,
+      "entry_price": 136.98,
+      "last_price": 136.98,
+      "stop": 131.13,
+      "target": 146.6,
+      "entry_time": "2026-12-31T20:39:04.980584",
+      "ma20_at_entry": 138.5096,
+      "source": "20-day range BUY"
     }
   },
   "trades": [
-    {
-      "time": "2026-06-22T19:17:34.020719",
-      "symbol": "ADP",
-      "side": "BUY",
-      "qty": 1.167897,
-      "price": 214.06,
-      "value": 250.0,
-      "pnl": 0,
-      "reason": "20-day range BUY"
-    },
-    {
-      "time": "2026-06-22T19:17:34.020719",
-      "symbol": "NKE",
-      "side": "BUY",
-      "qty": 5.787707,
-      "price": 43.195,
-      "value": 250.0,
-      "pnl": 0,
-      "reason": "20-day range BUY"
-    },
     {
       "time": "2026-06-25T16:02:41.409753",
       "symbol": "NKE",
@@ -1064,9 +1044,29 @@
       "value": 295.05,
       "pnl": 0,
       "reason": "20-day range BUY"
+    },
+    {
+      "time": "2026-12-31T20:39:04.980584",
+      "symbol": "HD",
+      "side": "SELL",
+      "qty": 0.866399,
+      "price": 319.525,
+      "value": 276.84,
+      "pnl": -7.81,
+      "reason": "stop/target"
+    },
+    {
+      "time": "2026-12-31T20:39:04.980584",
+      "symbol": "MRK",
+      "side": "BUY",
+      "qty": 2.130597,
+      "price": 136.98,
+      "value": 291.85,
+      "pnl": 0,
+      "reason": "20-day range BUY"
     }
   ],
-  "latest_scan_at": "2026-12-31T00:51:56.091033",
+  "latest_scan_at": "2026-12-31T20:38:52.459071",
   "rules": {
     "paper_only": true,
     "max_positions": 4,
